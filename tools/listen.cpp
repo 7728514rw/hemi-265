@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Renders the engine to WAV files without opening a window, and prints what it did.
 #include "../src/engine_sim.hpp"
 #include <chrono>

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Prints how loud each engine order and each octave band is in a slice of a WAV.
 // usage: spectrum file.wav start seconds rpm
 #include <cmath>

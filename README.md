@@ -4,6 +4,8 @@ Engines to look at and listen to: two Australian Chrysler Hemi Sixes (a 265 in E
 
 `./build.sh --install` builds the 265, copies it to /Applications and opens it. `./build.sh 245 --install` does the same for the 245. `./build.sh black --install` makes "Hemi 265 Black", the same 265 in front of a black wall with yellow stripes, and `./build.sh white --install` makes "Hemi 265 White", in a plain white room with no lettering. `./build.sh mgb --install` makes "MGB GT 1800", `./build.sh clk --install` makes "CLK 240 V6" and `./build.sh ba --install` makes "BA Falcon E-Gas". Needs Xcode and `brew install sdl3`.
 
+**© 2026 Holdfast Maintenance. All rights reserved.** You can look at this code here, but you can't copy, change, share or sell it, or use it in your own work, without written permission. See [LICENSE](LICENSE).
+
 ## Using it
 - START, then hold the space bar (or drag the throttle).
 - Drag to walk round it, scroll to move closer. The sound changes with where you stand.
@@ -20,7 +22,7 @@ Engines to look at and listen to: two Australian Chrysler Hemi Sixes (a 265 in E
 - The V6 rolls 45 degrees on its stand for the cutaway, so the bank being cut stands upright. The saw takes out a wedge with two cuts instead of one.
 
 ## Checking it
-- Add `-DHEMI245` when compiling a tool to get the 245, `-DENGINE_MGB` for the MGB `-DENGINE_CLK` for the CLK and `-DENGINE_BA` for the Falcon.
+- Add `-DHEMI245` when compiling a tool to get the 245, `-DENGINE_MGB` for the MGB, `-DENGINE_CLK` for the CLK and `-DENGINE_BA` for the Falcon.
 - `tools/listen.cpp` renders the sound to WAV and prints dyno and quarter-mile figures; `tools/spectrum.cpp` measures a WAV.
 - `tools/look.cpp` takes pictures from any angle without a window.
 - `Hemi265 --selftest` runs the real window and audio silently and reports frame rate and audio load.

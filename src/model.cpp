@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // The Chrysler sixes: 265 E49 and standard 245.
 #include "spec.hpp"
 #if !defined(ENGINE_MGB) && !defined(ENGINE_CLK) && !defined(ENGINE_BA)

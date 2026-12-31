@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Takes pictures of the model without opening a window.
 // usage: look out.png yaw pitch dist [cut mm] [theta] [moving 0/1] [tx ty tz] [w h] [fov] [exhaustK] [open] [roll]
 #include <cstdlib>

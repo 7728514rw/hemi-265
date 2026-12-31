@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Shared by every engine: paints and metals, and the parts that only differ in size.
 #pragma once
 #include "engine_sim.hpp"

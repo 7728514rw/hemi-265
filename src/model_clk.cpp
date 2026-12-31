@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // 2004 Mercedes CLK 240: the M112 E26, a 2.6 litre 90 degree V6. Cylinders 1 to 3 are the right bank (+Z), 4 to 6 the left.
 // Bore, stroke, valve sizes, firing order and layout are the real ones. Rod length, cylinder spacing, cam timing and the
 // castings' exact shapes are estimated.

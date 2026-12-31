@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Lettering, drawn once with macOS's own text system into one texture.
 #pragma once
 #include <cstdint>
@@ -7,7 +8,7 @@
 #include "render.hpp"
 
 struct Color { float r, g, b, a = 1; };
-enum Face { Label = 0, Heavy, Digits, Big, Small, kFaces };
+enum Face { Label = 0, Heavy, Digits, Big, Small, Mark, kFaces };   // Mark is only for the watermark
 
 class Canvas {                          // builds one frame of 2D, in points
  public:

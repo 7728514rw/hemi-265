@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Small solid-modelling kit. Everything is built in millimetres as loose
 // triangles, then welded and smoothed in bake().
 #pragma once

@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 #include "mesh.hpp"
 #include <unordered_map>
 

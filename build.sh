@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 # Builds "Hemi 265.app" into ./build, "Hemi 245.app" with: ./build.sh 245
 # or the 265 on a black background, "Hemi 265 Black.app", with: ./build.sh black
 # or in a plain white room, "Hemi 265 White.app", with: ./build.sh white

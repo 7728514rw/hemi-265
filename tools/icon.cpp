@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Draws the program's icon: the cutaway's firing cylinder on the Pacer yellow.
 #include <cstdlib>
 #include "../src/text.hpp"

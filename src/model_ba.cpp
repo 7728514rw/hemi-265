@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // 2003 Ford BA Falcon E-Gas: the 4.0 litre Barra straight six, running on LPG. Exhaust on the right (+Z), intake on the left (-Z).
 // Bore, stroke, rod length, journals, valve sizes, lift and cam timing come from Ford's Falcon workshop manual, and the
 // layout from its drawings. Cylinder spacing, valve angle, the castings' exact shapes and the gas gear's shape are estimated.

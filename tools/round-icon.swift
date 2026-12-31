@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Clips a square picture to the Mac icon shape, with the usual margin.
 import AppKit
 let a = CommandLine.arguments

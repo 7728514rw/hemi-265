@@ -1,11 +1,13 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 #include "text.hpp"
 #include <CoreGraphics/CoreGraphics.h>
 #include <CoreText/CoreText.h>
 
 namespace {
 struct Spec { const char* name; float size; };
-const Spec kSpec[kFaces] = {{"HelveticaNeue-Medium", 13}, {"HelveticaNeue-CondensedBlack", 17}, {"HelveticaNeue-CondensedBold", 34}, {"HelveticaNeue-CondensedBlack", 26}, {"HelveticaNeue", 11.5f}};
-const std::u16string kChars = [] { std::u16string s; for (char16_t c = 32; c < 127; c++) s += c; return s + u"\u00b7\u2013\u00b0\u2019\u00d7\u215f\u2044"; }();
+const Spec kSpec[kFaces] = {{"HelveticaNeue-Medium", 13}, {"HelveticaNeue-CondensedBlack", 17}, {"HelveticaNeue-CondensedBold", 34}, {"HelveticaNeue-CondensedBlack", 26}, {"HelveticaNeue", 11.5f}, {"HelveticaNeue-CondensedBlack", 76}};
+const std::u16string kChars = [] { std::u16string s; for (char16_t c = 32; c < 127; c++) s += c; return s + u"\u00a9\u00b7\u2013\u00b0\u2019\u00d7\u215f\u2044"; }();
+const std::u16string kMarkChars = u" ACDEFHILMNOST";   // HOLDFAST MAINTENANCE: big letters, so only the ones it needs
 
 CTFontRef font(const char* n, float size) {
   CFStringRef s = CFStringCreateWithCString(nullptr, n, kCFStringEncodingUTF8);
@@ -37,7 +39,7 @@ void Canvas::build(float sc) {
   for (int f = 0; f < kFaces; f++) {
     g_[f].clear();
     CTFontRef ft = font(kSpec[f].name, kSpec[f].size * sc);
-    for (char16_t ch : kChars) {
+    for (char16_t ch : f == Mark ? kMarkChars : kChars) {
       CGGlyph gl; UniChar u = ch;
       if (!CTFontGetGlyphsForCharacters(ft, &u, &gl, 1)) continue;
       CGRect b; CGSize adv;

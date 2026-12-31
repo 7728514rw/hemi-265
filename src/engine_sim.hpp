@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // The running engine: gas flow, combustion, pipes and crank, stepped at 96 kHz.
 // There are no recordings. The sound is the pressure that comes out of the
 // simulated tailpipe, carburettor mouths and block.

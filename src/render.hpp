@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 #pragma once
 #include <SDL3/SDL.h>
 #include <string>

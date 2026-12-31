@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Which engine this build is. The 265 is the default; ./build.sh 245 defines HEMI245,
 // ./build.sh mgb defines ENGINE_MGB (1973 MGB GT, 1.8), ./build.sh clk ENGINE_CLK (2004 CLK 240, 2.6 V6)
 // and ./build.sh ba ENGINE_BA (2003 BA Falcon E-Gas, the 4.0 straight six on LPG).

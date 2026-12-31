@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // The engine itself (see spec.hpp for which one). Millimetres while building, metres once baked.
 // +X is the front of the engine, +Y is up, +Z is the driver's side (plugs and
 // distributor), -Z the passenger side (Webers and extractors).

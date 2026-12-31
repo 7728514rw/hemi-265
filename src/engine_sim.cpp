@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 #include "engine_sim.hpp"
 #include <algorithm>
 #include <cstring>

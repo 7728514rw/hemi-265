@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // 1973 MGB GT: the 1.8 litre B-series, 18V version. Plugs on the right (+Z), carburettors and camshaft on the left (-Z).
 // Bore, stroke, rod length, valve sizes and timing are the real figures; the castings' exact shapes are estimated.
 #ifdef ENGINE_MGB

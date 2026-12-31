@@ -1,3 +1,4 @@
+// Copyright (c) 2026 Holdfast Maintenance. All rights reserved. See LICENSE.
 // Engines to look at and listen to: Hemi 265, Hemi 245, MGB GT 1800 and CLK 240 V6. spec.hpp says which one this is.
 #include <SDL3/SDL.h>
 #include <SDL3/SDL_main.h>
@@ -412,7 +413,17 @@ struct App {
     if (dragVol) volume = clampf((x - volBox.x - 8) / 100, 0, 1);
   }
 
-  void layout() { ui.clear(); hits.clear(); dash(); readouts(); tooltip(); }
+  // The owner's name over every picture, under the dash and pop-ups.
+  void watermark() {
+    Color c = kWhite ? ink : paper;
+    float floor = H - 128;
+    ui.text(Mark, W / 2, floor * 0.80f, "HOLDFAST MAINTENANCE", fade(c, kWhite ? 0.13f : 0.24f), 0.5f);
+    const char* own = "\u00a9 2026 Holdfast Maintenance";
+    float w = ui.width(Label, own) + 20;
+    ui.rect(W - 22 - w, floor - 43, w, 25, 4, fade(ink, 0.80f));
+    ui.text(Label, W - 32, floor - 26, own, paper, 1);
+  }
+  void layout() { ui.clear(); hits.clear(); watermark(); dash(); readouts(); tooltip(); }
 
   bool event(const SDL_Event& e) {
     switch (e.type) {
